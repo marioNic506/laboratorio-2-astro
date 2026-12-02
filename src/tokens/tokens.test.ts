@@ -13,4 +13,16 @@ describe('colorTokens', () => {
   it('define el color accent', () => {
     expect(colorTokens.accent).toBe('#ff9800');
   });
+
+  it('define el color error', () => {
+    expect(colorTokens.error).toBe('#d32f2f');
+  });
+
+  it('define el color warning', () => {
+    expect(colorTokens.warning).toBe('#ed6c02');
+  });
+
+  it('define el color success', () => {
+    expect(colorTokens.success).toBe('#2e7d32');
+  });
 });
